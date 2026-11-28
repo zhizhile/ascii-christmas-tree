@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>红蝴蝶结 · ASCII 圣诞树</title>
+<style>
+  * {box-sizing:border-box}
+  body {margin:0;background:#090c12;color:#ced5db;font:13px Consolas,monospace}
+  main {width:min(100%,56.25vh);width:min(100%,56.25svh);margin:auto;background:#10131b}
+  canvas {display:block;width:100%;aspect-ratio:720/784;background:#060b13}
+  header {display:flex;align-items:center;justify-content:space-between;padding:.38em 1em;background:#222733;font-size:clamp(9px,1.45vh,14px)}
+  button {background:transparent;border:0;color:#b9cbc5;cursor:pointer;font:inherit}
+  section {aspect-ratio:720/451;overflow:hidden}
+  pre {margin:0;padding:.45em .8em;color:#afc8ca;line-height:1.48;font-size:clamp(8px,min(1.42vh,2.5vw),15px)}
+</style>
+<main><canvas width="720" height="784" aria-label="飘雪中旋转的立体字符圣诞树，红蝴蝶结随着树尖长高"></canvas>
+<header><span>christmas-tree.js</span><button id="replay" type="button">↻ 重播</button></header>
+<section aria-label="绘制动画的代码"><pre></pre></section></main>
+<script src="christmas-tree.js"></script>
+</html>
